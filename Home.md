@@ -15,6 +15,8 @@ https://www.root3.nl/en/app-catalog/
 * Root3 App Catalog installed and configured on the device
 
 
+
+
 ### How to use BlankShot to add Root3 Applications to Intune Company Portal.
 
 First you need to navigate to Apps/MacOS in Intune. Then click + Add. Select MacOS App (PKG). Intune allows us to upload unsigned .pkg files now.
@@ -46,3 +48,5 @@ Set the required MacOS version for the application.
 Detection rules can easily be set up by removing com.khanitech.blankshot. Then inserting the bundle ID of the application, such as org.audacityteam.audacity used here. Set the App version to 1. Then make sure you have set Ignore app version to yes. This is because Root3 automatically updates the applications. And we can ignore this value.
 
 ![image](https://github.com/user-attachments/assets/2ab5f5f3-f46a-4f61-a877-9c2382a4e1ce)
+
+Set up user/group scoping and you are done :)
