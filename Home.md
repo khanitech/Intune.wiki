@@ -10,6 +10,7 @@ https://github.com/khanitech/Intune/tree/main/BlankShot
 
 Root3 App Catalog:
 https://www.root3.nl/en/app-catalog/
+https://docs.appcatalog.cloud/integration-guides/microsoft-intune
 
 ### Prerequisites: 
 * Intune MacOS environment
@@ -35,7 +36,20 @@ During the application configuration pages. You should ensure a few things are c
 
 
 The script segment is where we will put our actual install payload. Pre-install script has the #!/bin/zsh convention. Since you need something within both script fields, even if you just use one of them. 
-In the Post-install script, I have just used the default Root3 application install script with the Audacity bundle ID.
+In the Post-install script, I have just used the default Root3 application install script with the Audacity bundle ID. Documentation can be found here: https://docs.appcatalog.cloud/integration-guides/microsoft-intune
+
+```
+#!/bin/zsh --no-rcs
+
+# Install App Catalog when not installed yet
+if [[ ! -f "/usr/local/bin/catalog" ]]; then
+  curl -sSL https://cdn.appcatalog.cloud/install_app_catalog.zsh | zsh
+fi
+
+# Install app
+/usr/local/bin/catalog --install "BUNDLE_IDENTIFIER"
+```
+
 ![image](https://github.com/user-attachments/assets/731998a0-f656-4fc4-921e-1023e05fc2b1)
 
 
