@@ -7,6 +7,7 @@ Thanks to Konstantinos B. for assisting me with testing and configuration.
 ### Links
 BlankShot project:
 https://github.com/khanitech/Intune/tree/main/BlankShot
+
 Root3 App Catalog:
 https://www.root3.nl/en/app-catalog/
 
