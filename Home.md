@@ -9,7 +9,7 @@ https://github.com/khanitech/Intune/tree/main/BlankShot
 ### Root3 App Catalog:
 https://www.root3.nl/en/app-catalog/
 
-### ## Prerequisites: 
+### Prerequisites: 
 * Intune MacOS environment
 * MacOS device enrolled in Intune
 * Root3 App Catalog installed and configured on the device
