@@ -4,9 +4,10 @@ Until I add additional projects under this repo. This part of the Wiki will cove
 
 Thanks to Konstantinos B. for assisting me with testing and configuration.
 
-### BlankShot project:
+### Links
+BlankShot project:
 https://github.com/khanitech/Intune/tree/main/BlankShot
-### Root3 App Catalog:
+Root3 App Catalog:
 https://www.root3.nl/en/app-catalog/
 
 ### Prerequisites: 
